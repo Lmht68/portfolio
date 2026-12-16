@@ -5,8 +5,8 @@ function Skills() {
         <div className='flex flex-col justify-center items-center gap-6 p-5 md:p-10 content-block-bg'>
             <p className="text-base md:text-2xl font-bold text-title">I have experience with these technologies</p>
             <div aria-hidden="true">
-                <img src="https://go-skill-icons.vercel.app/api/icons?i=python,c,cpp,java,javascript,typescript,kotlin,bash,powershell,numpy,scipy,pandas,opencv,pytorch,sklearn,matplotlib,seaborn,qt,flask,fastapi,nodejs,expressjs,spring,react,jquery,tailwind,bootstrap,d3,jest,pytest,junit,selenium,sqlite,postgres,mongodb,firebase,aws,gcp,cmake,docker,githubactions,git,linux,arduino,raspberrypi&perline=15"
-                    alt="Programming languages and technologies: Python, C, C++, Java, JavaScript, Kotlin, Bash, PowerShell, NumPy, SciPy, Pandas, OpenCV, PyTorch, Scikit-learn, Matplotlib, Seaborn, Qt, Flask, FastAPI, Node.js, Express.js, Spring, React, jQuery, Tailwind CSS, Bootstrap, D3.js, Jest, Pytest, JUnit, Selenium, SQLite, PostgreSQL, MongoDB, Firebase, AWS, GCP, CMake, Docker, GitHub Actions, Git, Linux, Arduino, Raspberry Pi"
+                <img src="https://skillicons.dev/icons?i=python,c,cpp,java,javascript,typescript,bash,powershell,opencv,pytorch,qt,flask,fastapi,nodejs,react,tailwind,jest,selenium,sqlite,postgres,mongodb,aws,gcp,cmake,docker,githubactions,git,linux,arduino,raspberrypi&perline=15"
+                    alt="Programming languages and technologies: Python, C, C++, Java, JavaScript, Bash, PowerShell, OpenCV, PyTorch, Qt, Flask, FastAPI, Node.js, React, Tailwind CSS, Jest, Selenium, SQLite, PostgreSQL, MongoDB, AWS, GCP, CMake, Docker, GitHub Actions, Git, Linux, Arduino, Raspberry Pi"
                 />
             </div>
             <div className="flex gap-3 sm:gap-4 md:gap-6 items-center md:justify-center w-full overflow-x-auto">
